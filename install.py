@@ -19,7 +19,7 @@ def copy(p,dest,backup=None):
             bp=backup/rel
             bp.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(target,bp,follow_symlinks=False)
-        if target.is_symlink():target.unlink()
+        if target.is_symlink() or p.is_symlink():target.unlink()
     if p.is_symlink():
         link=os.readlink(p)
         if P(link).is_absolute():raise SystemExit(f"Absolute source symlink: {rel}")
