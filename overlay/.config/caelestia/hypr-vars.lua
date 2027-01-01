@@ -1,0 +1,38 @@
+-- Heavenly Little Guy: monochrome Material You
+local palette = require("scheme.current")
+return {
+    cursorTheme = "LittleGuy-Expressive",
+    cursorSize = 36,
+    windowGapsIn = 8,
+    windowGapsOut = 12,
+    singleWindowGapsOut = 12,
+    windowRounding = 22,
+    windowBorderSize = 2,
+    windowOpacity = 0.91,
+    blurEnabled = true,
+    blurSize = 20,
+    blurPasses = 4,
+    blurSpecialWs = true,
+    blurPopups = true,
+    blurInputMethods = true,
+    blurXray = false,
+    shadowEnabled = false,
+    activeWindowBorderColour = "rgba(" .. (palette.primary == "ffffff" and "eeeeee" or palette.primary) .. "ff)",
+    inactiveWindowBorderColour = "rgba(454545aa)",
+
+    -- Familiar Hyprland controls, with Caelestia shortcuts kept as aliases.
+    kbTerminal = { "SUPER + Q", "SUPER + T" },
+    kbCloseWindow = "SUPER + C",
+    kbEditor = "SUPER + SHIFT + E",
+    kbLauncher = "SUPER + SHIFT + R",
+    kbToggleWindowFloating = { "SUPER + V", "SUPER + ALT + Space" },
+    kbClipboard = "SUPER + SHIFT + V",
+    kbPinWindow = "SUPER + ALT + P",
+    kbMusicWs = "SUPER + ALT + M",
+    kbTodoWs = "CTRL + SUPER + R",
+    kbSession = { "SUPER + M", "CTRL + ALT + Delete" },
+    kbMoveWinToWs = "SUPER + SHIFT",
+    kbMoveWinToWsSilent = "SUPER + ALT",
+    kbMoveWinToWsSpecial = { "SUPER + ALT + S", "CTRL + SUPER + SHIFT + Up" },
+    kbScreenshotRegion = "CTRL + SHIFT + Print",
+}

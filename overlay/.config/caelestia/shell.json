@@ -1,0 +1,66 @@
+{
+  "appearance": {
+    "rounding": {
+      "scale": 1.2
+    },
+    "spacing": {
+      "scale": 1.15
+    },
+    "padding": {
+      "scale": 1.2
+    },
+    "font": {
+      "scale": 1.4
+    },
+    "anim": {
+      "durations": {
+        "scale": 0.85
+      }
+    },
+    "transparency": {
+      "enabled": true,
+      "base": 0.74,
+      "layers": 0.64,
+      "blurEnabled": true
+    }
+  },
+  "bar": {
+    "persistent": true,
+    "workspaces": {
+      "occupiedBg": true,
+      "activeIndicator": true
+    },
+    "tray": {
+      "recolour": true
+    },
+    "clock": {
+      "background": true
+    }
+  },
+  "border": {
+    "thickness": 8,
+    "rounding": 26,
+    "smoothing": 20
+  },
+  "dashboard": {
+    "performance": {
+      "showBattery": false,
+      "showCpu": true,
+      "showGpu": true,
+      "showMemory": true,
+      "showStorage": true,
+      "showNetwork": true
+    },
+    "showPerformance": true,
+    "resourceUpdateInterval": 1000
+  },
+  "background": {
+    "desktopClock": {
+      "enabled": false
+    }
+  },
+  "lock": {
+    "useWallpaper": true,
+    "recolourLogo": true
+  }
+}

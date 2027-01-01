@@ -1,0 +1,29 @@
+{
+  "apps": {
+    "browser": [
+      "firefox"
+    ],
+    "editor": [
+      "caelestia",
+      "app",
+      "-e",
+      "terminal",
+      "micro"
+    ],
+    "fileExplorer": [
+      "thunar"
+    ],
+    "shell": [
+      "fish"
+    ],
+    "terminal": [
+      "foot"
+    ]
+  },
+  "scheme": {
+    "smart": {
+      "mode": false,
+      "flavour": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Little Guy
+Comment=Private local Ollama desktop mascot
+Exec=@HOME@/.config/quickshell/littleguy/Launch-LittleGuy.sh
+Terminal=false
+Type=Application
+Categories=Utility;
+Icon=@HOME@/.icons/LittleGuy-Expressive/svg/default.svg

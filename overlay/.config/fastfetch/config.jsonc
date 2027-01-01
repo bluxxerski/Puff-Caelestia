@@ -1,0 +1,101 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "raw",
+    "source": "@HOME@/.config/fastfetch/heavenly-little-guy.sixel",
+    "width": 28,
+    "height": 14,
+    "padding": {
+      "top": 1,
+      "left": 2,
+      "right": 3
+    },
+    "position": "auto"
+  },
+  "display": {
+    "separator": "  ",
+    "color": "white",
+    "key": {
+      "width": 13
+    },
+    "showErrors": false,
+    "percent": {
+      "color": {
+        "green": "white",
+        "yellow": "white",
+        "red": "white"
+      }
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "╭─ ARCH LINUX ──────────────────────"
+    },
+    {
+      "type": "title",
+      "format": "{user-name} @ {host-name}"
+    },
+    {
+      "type": "os",
+      "key": "│ OS"
+    },
+    {
+      "type": "kernel",
+      "key": "│ Kernel",
+      "format": "{release}"
+    },
+    {
+      "type": "wm",
+      "key": "│ Desktop"
+    },
+    {
+      "type": "shell",
+      "key": "│ Shell"
+    },
+    {
+      "type": "terminal",
+      "key": "│ Terminal"
+    },
+    {
+      "type": "custom",
+      "format": "├─ HARDWARE ────────────────────────"
+    },
+    {
+      "type": "cpu",
+      "key": "│ CPU",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": "│ GPU",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "│ RAM",
+      "format": "{used} / {total}  ({percentage})"
+    },
+    {
+      "type": "disk",
+      "key": "│ Storage",
+      "folders": "/",
+      "format": "{size-used} / {size-total}"
+    },
+    {
+      "type": "display",
+      "key": "│ Display",
+      "format": "{width}×{height} @ {refresh-rate} Hz"
+    },
+    {
+      "type": "uptime",
+      "key": "│ Uptime"
+    },
+    {
+      "type": "custom",
+      "format": "╰────────────────────────────── ◉ ──"
+    },
+    "break"
+  ]
+}
